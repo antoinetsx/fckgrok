@@ -1,0 +1,13 @@
+{
+  "manifest_version": 2,
+  "name": "Remove Button Extension",
+  "version": "1.0",
+  "description": "Supprime les éléments boutons spécifiques de la page",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
